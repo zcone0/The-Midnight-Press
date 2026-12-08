@@ -21,6 +21,7 @@ import PressLedger from "./components/PressLedger";
 import ScholarLensDrawer from "./components/ScholarLensDrawer";
 import CellarDust from "./components/CellarDust";
 import CandleLightOverlay from "./components/CandleLightOverlay";
+import TutorialModal from "./components/TutorialModal";
 
 const INITIAL_STATS = { veracity: 50, allegiance: 0, heat: 15 };
 
@@ -52,6 +53,7 @@ export default function App() {
   // Top-level screen router: "title" | "playing" | "morning" | "ending"
   const [screen, setScreen] = useState("title");
   const [isPaused, setIsPaused] = useState(false);
+  const [tutorialOpen, setTutorialOpen] = useState(false);
 
   // Campaign state
   const [nightIndex, setNightIndex] = useState(0);
@@ -78,17 +80,19 @@ export default function App() {
   // 1. Escape key toggles Pause Menu during gameplay
   useEffect(() => {
     function handleKeyDown(e) {
-      if (e.key === "Escape" && screen === "playing") {
-        if (scholarOpen) {
+      if (e.key === "Escape") {
+        if (tutorialOpen) {
+          setTutorialOpen(false);
+        } else if (scholarOpen) {
           setScholarOpen(false);
-        } else {
+        } else if (screen === "playing") {
           setIsPaused((prev) => !prev);
         }
       }
     }
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [screen, scholarOpen]);
+  }, [screen, scholarOpen, tutorialOpen]);
 
   useEffect(() => {
     function handleButtonClick(event) {
@@ -353,6 +357,7 @@ export default function App() {
             setFocusedBlockId(null);
             setScholarOpen(true);
           }}
+          onOpenTutorial={() => setTutorialOpen(true)}
         />
       )}
 
@@ -446,6 +451,10 @@ export default function App() {
           setIsPaused(false);
           setScholarOpen(true);
         }}
+        onOpenTutorial={() => {
+          setIsPaused(false);
+          setTutorialOpen(true);
+        }}
         onSaveAndQuit={() => {
           setIsPaused(false);
           setScreen("title");
@@ -460,6 +469,16 @@ export default function App() {
         placedIds={placedIds}
         variantsMap={variantsMap}
         focusedBlockId={focusedBlockId}
+      />
+
+      <TutorialModal
+        isOpen={tutorialOpen}
+        onClose={() => setTutorialOpen(false)}
+        showStartButton={screen === "title"}
+        onStartFromTutorial={() => {
+          setTutorialOpen(false);
+          handleStartNewGame();
+        }}
       />
     </>
   );

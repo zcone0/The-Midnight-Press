@@ -131,11 +131,12 @@ export default function LeadTypeBlock({
   return (
     <article
       ref={cardRef}
+      data-category={block.category}
       style={{
         "--cols": active.width,
         "--rows": active.height,
       }}
-      className={`lead-block${active.height === 1 ? " is-single-row" : ""}${isDragging ? " is-dragging" : ""}`}
+      className={`lead-block ${isDragging ? "is-dragging" : ""}`}
       onPointerDown={handlePointerDown}
       onPointerMove={handlePointerMove}
       onPointerUp={handlePointerUp}

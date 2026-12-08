@@ -5,6 +5,7 @@ export default function PauseMenu({
   onResume,
   onToggleMute,
   onOpenScholar,
+  onOpenTutorial,
   onSaveAndQuit,
   onRestart,
 }) {
@@ -32,6 +33,9 @@ export default function PauseMenu({
           <button type="button" className="secondary-btn" onClick={onOpenScholar}>
             Open Scholar’s Lens
           </button>
+          <button type="button" className="secondary-btn" onClick={onOpenTutorial}>
+            Printer’s Manual (Help & Icons)
+            </button>
           <button type="button" className="secondary-btn" onClick={onSaveAndQuit}>
             Save & Return to Title
           </button>

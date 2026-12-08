@@ -10,19 +10,23 @@ const NIGHT_TWO_BLOCKS = [
       veracityDelta: -10,
       allegianceDelta: -5,
       heatDelta: 0,
-      note: "Burying smuggled prisoner testimony weakens your paper's honesty (-10 Veracity).",
+      note: "Burying smuggled detainee testimony weakens your paper's honesty (-10 Veracity).",
     },
     scholarMeta: {
-      sourceType: "Primary Source (Detainee Account)",
-      citation: "Primary Source Placeholder — Captured Patriot Accounts in Occupied New York (Oct. 1776).",
-      secondaryTieIn: "Illustrates how first-hand testimony of British detention turned abstract grievances into urgent moral outrage.",
-      designRationale: "High Veracity and high Heat force players to decide if verified truth is worth attracting patrols.",
+      sourceType: "Primary Source Context (Occupied Manhattan Detainees)",
+      citation:
+        "Adelman, Joseph M. \"'A Constitutional Conveyance of Intelligence, Public and Private'.\" Enterprise & Society, vol. 11, no. 4, Dec. 2010, pp. 709–752.",
+      secondaryTieIn:
+        "Shows how clandestine circulation of eyewitness grievances inside occupied ports sustained Patriot morale even when official presses were silenced.",
+      designRationale:
+        "High Veracity paired with sharp Heat forces players to weigh truthful reporting against physical danger.",
     },
     variants: {
       unvarnished: {
         label: "Smuggled Testimony",
-        headline: "THE SUGAR-HOUSE PRISONERS",
-        excerpt: "“Two hundred captives share spoiled bread behind nailed shutters off Liberty Street.”",
+        headline: "CAPTIVES CROWD THE SUGAR-HOUSES",
+        excerpt:
+          "Two hundred Continental prisoners share cramped warehouse floors and spoiled rations behind nailed shutters off Liberty Street.",
         width: 2,
         height: 3,
         veracityDelta: +18,
@@ -31,8 +35,9 @@ const NIGHT_TWO_BLOCKS = [
       },
       softened: {
         label: "Cautious Inquiry",
-        headline: "INQUIRY ON DETAINEE RATIONS",
-        excerpt: "“Townsfolk respectfully petition the Provost Marshal to inspect warehouse quarters.”",
+        headline: "INQUIRY ON DETAINEE QUARTERS",
+        excerpt:
+          "Townsfolk respectfully petition the Provost Marshal to inspect winter bedding inside city warehouses.",
         width: 2,
         height: 2,
         veracityDelta: +8,
@@ -43,38 +48,43 @@ const NIGHT_TWO_BLOCKS = [
   },
   {
     id: "loyalist_refugee_plea",
-    category: "Loyalist Letter",
+    category: "Primary Source",
     allegiance: "loyalist",
     veracity: "verified",
     omissionPenalty: {
-      veracityDelta: -6,
+      veracityDelta: -7,
       allegianceDelta: +6,
       heatDelta: +5,
-      note: "Excluding documented Loyalist hardship makes your coverage look one-sided (-6 Veracity).",
+      note: "Omitting documented Loyalist hardship makes coverage look partisan (-7 Veracity).",
     },
     scholarMeta: {
-      sourceType: "Primary Source (Loyalist Petition)",
-      citation: "Primary Source Placeholder — New York Loyalist Refugee Petition (1776).",
-      secondaryTieIn: "Demonstrates that factual suffering existed on both sides of the civil conflict in 1776 Manhattan.",
-      designRationale: "Printing a verified Loyalist letter raises Veracity while nudging Allegiance toward the Crown.",
+      sourceType: "Secondary Scholarship (Loyalist Print & Divided New York)",
+      citation:
+        "Crary, Catherine Snell. \"The Tory and the Spy: The Double Life of James Rivington.\" The William and Mary Quarterly, vol. 16, no. 1, 1959, pp. 61–72.",
+      secondaryTieIn:
+        "Highlights the complex loyalties of New York's print public, where Loyalist refugees and printers faced boycotts, intimidation, and property loss from Whig committees.",
+      designRationale:
+        "Rewards Veracity while pulling Allegiance toward the Crown, testing whether Patriot-leaning players will print verified opposing suffering.",
     },
     variants: {
       unvarnished: {
-        label: "Full Grievance",
-        headline: "ESTATES SEIZED BY COMMITTEES",
-        excerpt: "“My father spoke for peace with Parliament; by dawn our farmstead was auctioned off.”",
+        label: "Full Refugee Petition",
+        headline: "ESTATES SEIZED BY COUNTY COMMITTEES",
+        excerpt:
+          "Families fleeing Long Island report farmsteads auctioned off overnight after refusing to renounce royal allegiance.",
         width: 2,
-        height: 2,
+        height: 3,
         veracityDelta: +14,
         allegianceDelta: -18,
         heatDelta: -10,
       },
       softened: {
         label: "Short Appeal",
-        headline: "REFUGEES SEEK HARBOR SHELTER",
-        excerpt: "“Families displaced from Long Island ask vestrymen for firewood before frost.”",
+        headline: "DISPLACED FAMILIES SEEK WINTER FUEL",
+        excerpt:
+          "Refugees arriving by ferry request firewood and dry rooms before November frost sets in.",
         width: 2,
-        height: 1,
+        height: 2,
         veracityDelta: +6,
         allegianceDelta: -6,
         heatDelta: -4,
@@ -90,19 +100,23 @@ const NIGHT_TWO_BLOCKS = [
       veracityDelta: 0,
       allegianceDelta: +8,
       heatDelta: +22,
-      note: "Failing to publish the Marshal's curfew puts your cellar on the raid list (+22 Heat).",
+      note: "Ignoring the Marshal's press inspection order puts your cellar on the raid list (+22 Heat).",
     },
     scholarMeta: {
-      sourceType: "Primary Source (Martial Law Notice)",
-      citation: "Garrison General Orders, Occupied New York (Oct. 1776).",
-      secondaryTieIn: "Shows how occupying authorities co-opted local print shops to enforce everyday compliance.",
-      designRationale: "Wide 4×1 banner forces a spatial choice: top-page loyalty or buried compliance.",
+      sourceType: "Secondary Scholarship (Occupation Press Control)",
+      citation:
+        "Crary, Catherine Snell. \"The Tory and the Spy: The Double Life of James Rivington.\" The William and Mary Quarterly, vol. 16, no. 1, 1959, pp. 61–72.",
+      secondaryTieIn:
+        "Illustrates how occupation authorities leaned on cooperative printers to enforce martial order while hostile editors had to flee or hide.",
+      designRationale:
+        "Forces a spatial decision: surrender prime top-fold space or bury compliance on Row 6.",
     },
     variants: {
       unvarnished: {
         label: "Full Martial Decree",
         headline: "ALL PRESSES SUBJECT TO INSPECTION",
-        excerpt: "“No broadsheet may circulate after sundown without stamp of the King's Quartermaster.”",
+        excerpt:
+          "By Order of the Commandant: No broadsheet may circulate past dusk without clearance from the Quartermaster.",
         width: 4,
         height: 1,
         veracityDelta: 0,
@@ -112,7 +126,8 @@ const NIGHT_TWO_BLOCKS = [
       softened: {
         label: "Abridged Notice",
         headline: "NIGHT WATCH HOURS EXTENDED",
-        excerpt: "“Merchants are advised to shutter shops prior to the nine o'clock drum.”",
+        excerpt:
+          "Shopkeepers are advised to shutter windows prior to the nine o'clock garrison drum.",
         width: 2,
         height: 1,
         veracityDelta: +2,
@@ -121,31 +136,80 @@ const NIGHT_TWO_BLOCKS = [
       },
     },
   },
+  {
+    id: "rebel_raid_rumor",
+    category: "Tavern Dispatch",
+    allegiance: "patriot",
+    veracity: "rumor",
+    omissionPenalty: {
+      veracityDelta: +5,
+      allegianceDelta: -4,
+      heatDelta: 0,
+      note: "Refusing to print a wild dockside victory rumor protects your credibility (+5 Veracity).",
+    },
+    scholarMeta: {
+      sourceType: "Secondary Scholarship (Wartime Rumor vs. Credibility)",
+      citation:
+        "Adelman, Joseph M. \"'A Constitutional Conveyance of Intelligence, Public and Private'.\" Enterprise & Society, vol. 11, no. 4, Dec. 2010, pp. 709–752.",
+      secondaryTieIn:
+        "Shows how printers constantly balanced sensational partisan rumors against their long-term reputation as trustworthy conveyors of news.",
+      designRationale:
+        "Offers a tempting Patriot surge in exchange for steep Veracity loss and dangerous Heat.",
+    },
+    variants: {
+      unvarnished: {
+        label: "Boastful Broadside",
+        headline: "TEN THOUSAND REBELS MASS ON HUDSON!",
+        excerpt:
+          "Ferrymen whisper that Continental barges will storm the battery at midnight and drive the regulars into the sea.",
+        width: 2,
+        height: 3,
+        veracityDelta: -18,
+        allegianceDelta: +22,
+        heatDelta: +22,
+      },
+      softened: {
+        label: "Unconfirmed Note",
+        headline: "MOVEMENT SIGHTED ACROSS THE RIVER",
+        excerpt:
+          "Travelers from Jersey report scattered campfires along the palisades, though numbers remain unknown.",
+        width: 2,
+        height: 2,
+        veracityDelta: -5,
+        allegianceDelta: +8,
+        heatDelta: +7,
+      },
+    },
+  },
 ];
 
 const NIGHT_THREE_BLOCKS = [
   {
     id: "paine_crisis_excerpt",
-    category: "Contraband Pamphlet",
+    category: "Primary Source",
     allegiance: "patriot",
     veracity: "verified",
     omissionPenalty: {
       veracityDelta: 0,
       allegianceDelta: -12,
       heatDelta: -5,
-      note: "Holding back Paine's smuggled essay leaves Patriot morale faltering (-12 Patriot).",
+      note: "Withholding Paine's smuggled essay leaves Patriot spirits faltering (-12 Patriot).",
     },
     scholarMeta: {
-      sourceType: "Primary Source (Revolutionary Pamphlet)",
-      citation: "Paine, Thomas. The American Crisis, No. I (Dec. 1776).",
-      secondaryTieIn: "Highlights how accessible, emotionally resonant print sustained resistance at the Revolution's darkest hour.",
-      designRationale: "Massive Allegiance surge paired with high Heat makes Night 3 a climactic gamble.",
+      sourceType: "Primary Source (Revolutionary Pamphlet, Dec. 19, 1776)",
+      citation:
+        "Paine, Thomas. The American Crisis, No. I. Pennsylvania Journal, 19 Dec. 1776.",
+      secondaryTieIn:
+        "Demonstrates how widely reprinted essays—first published in Philadelphia's Pennsylvania Journal—rallied wavering colonists during the bleak December retreat.",
+      designRationale:
+        "Massive Patriot Allegiance gain paired with severe Heat makes Night 3 a climactic editorial gamble.",
     },
     variants: {
       unvarnished: {
         label: "Unabridged Broadside",
         headline: "THE TIMES THAT TRY MEN'S SOULS",
-        excerpt: "“The summer soldier and the sunshine patriot will, in this crisis, shrink from service.”",
+        excerpt:
+          "A smuggled Philadelphia pamphlet warns that fair-weather patriots shrink in winter, while those who stand firm earn lasting gratitude.",
         width: 2,
         height: 3,
         veracityDelta: +10,
@@ -154,8 +218,9 @@ const NIGHT_THREE_BLOCKS = [
       },
       softened: {
         label: "Coded Essay",
-        headline: "ON WINTER FORTITUDE",
-        excerpt: "“Hard seasons test every citizen's resolve more fiercely than calm summers.”",
+        headline: "REFLECTIONS ON WINTER RESOLVE",
+        excerpt:
+          "An anonymous essayist urges citizens across the colonies not to abandon conviction during harsh December trials.",
         width: 2,
         height: 2,
         veracityDelta: +6,
@@ -173,19 +238,23 @@ const NIGHT_THREE_BLOCKS = [
       veracityDelta: -4,
       allegianceDelta: +8,
       heatDelta: +16,
-      note: "Suppressing Howe's Amnesty Proclamation alerts Tory informants (+16 Heat).",
+      note: "Suppressing the Royal Amnesty Proclamation alerts Tory informants (+16 Heat).",
     },
     scholarMeta: {
-      sourceType: "Primary Source (Royal Amnesty Proclamation)",
-      citation: "Howe, Richard & William Howe. Proclamation of Amnesty (Nov. 30, 1776).",
-      secondaryTieIn: "Illustrates Britain's dual strategy of military pressure and print-distributed clemency offers.",
-      designRationale: "Offers major Heat relief and Loyalist pull right when players are closest to a raid.",
+      sourceType: "Primary Source (Royal Amnesty Proclamation, Nov. 30, 1776)",
+      citation:
+        "Howe, Richard, and William Howe. Proclamation of Amnesty, New York, 30 Nov. 1776, reprinted in The Annual Register for the Year 1777 (1805), pp. 295–296.",
+      secondaryTieIn:
+        "Illustrates Britain's combined use of military pressure and printed pardons to win back wavering colonists in New York and New Jersey.",
+      designRationale:
+        "Provides major Heat relief and strong Loyalist pull right when players are closest to a raid.",
     },
     variants: {
       unvarnished: {
         label: "Full Crown Pardon",
-        headline: "SIXTY DAYS FOR ROYAL PARDON",
-        excerpt: "“All who swear fidelity to His Majesty within sixty days shall receive full protection.”",
+        headline: "SIXTY DAYS FOR HIS MAJESTY'S PARDON",
+        excerpt:
+          "Admiral and General Howe offer full royal pardon to all subjects who lay down arms and swear allegiance within sixty days.",
         width: 4,
         height: 1,
         veracityDelta: +6,
@@ -194,8 +263,9 @@ const NIGHT_THREE_BLOCKS = [
       },
       softened: {
         label: "Footnote Summary",
-        headline: "AMNESTY TERMS POSTED AT DOCKS",
-        excerpt: "“Copies of the Commissioners' November terms remain available at City Hall.”",
+        headline: "AMNESTY COPIES POSTED AT CITY HALL",
+        excerpt:
+          "Printed terms from the King's Commissioners remain available for public inspection near the docks.",
         width: 2,
         height: 1,
         veracityDelta: +4,
@@ -206,41 +276,91 @@ const NIGHT_THREE_BLOCKS = [
   },
   {
     id: "jersey_casualty_ledger",
-    category: "Verified Ledger",
+    category: "Primary Source",
     allegiance: "neutral",
     veracity: "verified",
     omissionPenalty: {
       veracityDelta: -12,
       allegianceDelta: +6,
       heatDelta: 0,
-      note: "Hiding the grim retreat tally sacrifices truthfulness for optimism (-12 Veracity).",
+      note: "Hiding the grim Delaware retreat tally sacrifices truth for optimism (-12 Veracity).",
     },
     scholarMeta: {
-      sourceType: "Secondary Article Concept (Wartime Information Control)",
-      citation: "Secondary Article Placeholder — News Networks & Casualty Reporting in 1776.",
-      secondaryTieIn: "Tests whether editors told uncomfortable truths when military defeats threatened public spirit.",
-      designRationale: "Large Veracity gain without partisan bias rewards printers committed to factual chronicles.",
+      sourceType: "Primary Source Context (Nov.–Dec. 1776 Retreat Correspondence)",
+      citation:
+        "Washington, George. Letter to John Hancock, 30 Nov. 1776 (reporting withdrawal across the Delaware River).",
+      secondaryTieIn:
+        "Tests whether an editor publishes painful, verified military setbacks when readers crave comforting illusions.",
+      designRationale:
+        "High Veracity gain with slight Loyalist morale drift rewards printers committed to unvarnished chronicles.",
     },
     variants: {
       unvarnished: {
         label: "Complete Return",
-        headline: "CONTINENTALS CROSS THE DELAWARE",
-        excerpt: "“Fewer than three thousand fit men remain with Gen. Washington after the Jersey retreat.”",
+        headline: "CONTINENTALS WITHDRAW ACROSS DELAWARE",
+        excerpt:
+          "Verified dispatches confirm Washington's thinned brigades crossed into Pennsylvania short of blankets, shoes, and powder.",
         width: 2,
-        height: 2,
+        height: 3,
         veracityDelta: +20,
         allegianceDelta: -6,
         heatDelta: +4,
       },
       softened: {
         label: "Vague Dispatch",
-        headline: "WINTER QUARTERS IN PENNSYLVANIA",
-        excerpt: "“Continental detachments have withdrawn across the river ahead of December snows.”",
+        headline: "WINTER QUARTERS WEST OF THE RIVER",
+        excerpt:
+          "Continental detachments have taken winter stations across the Delaware ahead of December snows.",
         width: 2,
-        height: 1,
+        height: 2,
         veracityDelta: +6,
         allegianceDelta: +2,
         heatDelta: 0,
+      },
+    },
+  },
+  {
+    id: "congress_collapse_rumor",
+    category: "Tavern Dispatch",
+    allegiance: "loyalist",
+    veracity: "rumor",
+    omissionPenalty: {
+      veracityDelta: +5,
+      allegianceDelta: +4,
+      heatDelta: +4,
+      note: "Rejecting a false Tory rumor protects your journalistic integrity (+5 Veracity).",
+    },
+    scholarMeta: {
+      sourceType: "Secondary Scholarship (Partisan Disinformation in Occupied NYC)",
+      citation:
+        "Crary, Catherine Snell. \"The Tory and the Spy: The Double Life of James Rivington.\" The William and Mary Quarterly, vol. 16, no. 1, 1959, pp. 61–72.",
+      secondaryTieIn:
+        "Mirrors how Loyalist coffeehouse rumors and exaggerations sought to convince occupied New Yorkers that the rebellion had already collapsed.",
+      designRationale:
+        "Offers big Heat reduction and Loyalist sway while severely punishing Veracity—the Loyalist mirror to Night 1's Patriot rumor.",
+    },
+    variants: {
+      unvarnished: {
+        label: "Sensational Obituary",
+        headline: "CONGRESS DISBANDS IN PHILADELPHIA!",
+        excerpt:
+          "Coffeehouse gossip claims rebel delegates fled south in panic and emissaries are sailing to beg Parliament for mercy.",
+        width: 2,
+        height: 3,
+        veracityDelta: -18,
+        allegianceDelta: -22,
+        heatDelta: -14,
+      },
+      softened: {
+        label: "Cautious Rumor",
+        headline: "DELEGATES DEBATE LEAVING PHILADELPHIA",
+        excerpt:
+          "Unconfirmed letters suggest Congress may relocate inland should British columns cross the Delaware.",
+        width: 2,
+        height: 2,
+        veracityDelta: -4,
+        allegianceDelta: -8,
+        heatDelta: -4,
       },
     },
   },
@@ -253,7 +373,7 @@ export const NIGHTS = [
     dateline: "Hanover Square, Sept. 21, 1776",
     title: "The Great Fire of New York",
     briefing:
-      "A quarter of Manhattan smolders after midnight. British patrols blame Patriot arsonists while tavern rumors blame the garrison.",
+      "A fifth of Manhattan smolders after midnight. Choose which of tonight's four dispatches reach the page—and which remain silent.",
     blocks: NIGHT_ONE_BLOCKS,
   },
   {
@@ -262,7 +382,7 @@ export const NIGHTS = [
     dateline: "Hanover Square, Oct. 19, 1776",
     title: "Martial Law & The Sugar-Houses",
     briefing:
-      "Curfew tightens across occupied wards. Both smuggled prisoner letters and displaced Loyalist pleas reach your cellar door.",
+      "Curfew tightens across occupied wards. Prisoner testimony, Loyalist pleas, a royal decree, and a wild rumor all vie for space.",
     blocks: NIGHT_TWO_BLOCKS,
   },
   {
@@ -271,7 +391,7 @@ export const NIGHTS = [
     dateline: "Hanover Square, Dec. 21, 1776",
     title: "The Midnight Crisis",
     briefing:
-      "Washington retreats across New Jersey. General Howe offers royal pardons while smuggled pages of Thomas Paine arrive in a flour sack.",
+      "Washington retreats across the Delaware. Royal pardons, smuggled pages of Paine, grim casualty returns, and Tory rumors collide.",
     blocks: NIGHT_THREE_BLOCKS,
   },
 ];

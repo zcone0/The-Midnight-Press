@@ -3,18 +3,33 @@ export const PROJECT_THESIS =
 
 export const WORKS_CITED = [
   {
-    type: "Primary Source",
+    type: "Academic Article (Primary Secondary Source)",
     entry:
-      "Replace with your chosen 1776 primary source (e.g., Rivington's New-York Gazette, John Holt's New-York Journal, or Paine's The American Crisis).",
+      "Adelman, Joseph M. \"'A Constitutional Conveyance of Intelligence, Public and Private': The Post Office, the Business of Printing, and the American Revolution.\" Enterprise & Society, vol. 11, no. 4, Dec. 2010, pp. 709–752. Cambridge University Press, https://www.cambridge.org/core/journals/enterprise-and-society/article/constitutional-conveyance-of-intelligence-public-and-private-the-post-office-the-business-of-printing-and-the-american-revolution/FA7A46B9A47C7B057FE0D3D4F42B8DBF.",
   },
   {
-    type: "Academic Article",
+    type: "Academic Article (Occupied NYC Printers)",
     entry:
-      "Replace with the new peer-reviewed academic article you read specifically for this project (MLA/Chicago format).",
+      "Crary, Catherine Snell. \"The Tory and the Spy: The Double Life of James Rivington.\" The William and Mary Quarterly, vol. 16, no. 1, 1959, pp. 61–72.",
   },
   {
-    type: "Course Reading",
+    type: "Primary Source (Dec. 1776 Pamphlet)",
     entry:
-      "Replace with the specific American Studies I course text tied to your Revolution unit.",
+      "Paine, Thomas. The American Crisis, No. I. Pennsylvania Journal, 19 Dec. 1776. Project Gutenberg, https://www.gutenberg.org/files/3741/3741-h/3741-h.htm.",
+  },
+  {
+    type: "Primary Source (Nov. 1776 Proclamation)",
+    entry:
+      "Howe, Richard, and William Howe. Proclamation of Amnesty, New York, 30 Nov. 1776. Reprinted in The Annual Register, or a View of the History, Politics, and Literature, for the Year 1777, 5th ed., J. Seeley and J. Wright, 1805, pp. 295–296.",
+  },
+  {
+    type: "Primary Source Collection (Sept. 1776 Fire Dispatches)",
+    entry:
+      "Force, Peter, editor. American Archives: Fifth Series, vol. 2, M. St. Clair Clarke and Peter Force, 1851, pp. 461–463, 493–494.",
+  },
+  {
+    type: "Course Reading (Add Your Class Text Here)",
+    entry:
+      "[Insert the specific American Studies I textbook chapter or assigned reading from your American Revolution unit here.]",
   },
 ];

@@ -4,6 +4,7 @@ export default function TitleScreen({
   onNewGame,
   onContinue,
   onOpenScholar,
+  onOpenTutorial,
 }) {
   return (
     <section className="fullscreen-stage">
@@ -32,21 +33,24 @@ export default function TitleScreen({
         </div>
 
         <div className="modal-actions">
-          {hasSave && (
+            {hasSave && (
             <button type="button" className="primary-btn" onClick={onContinue}>
               Continue Press (Night {savedNightNumber})
             </button>
-          )}
-          <button
+            )}
+            <button
             type="button"
             className={hasSave ? "secondary-btn" : "primary-btn"}
             onClick={onNewGame}
-          >
+            >
             {hasSave ? "Start Fresh (Night 1)" : "Light the Lantern — Begin Night 1"}
-          </button>
-          <button type="button" className="ghost-btn" onClick={onOpenScholar}>
+            </button>
+            <button type="button" className="ghost-btn" onClick={onOpenScholar}>
             Inspect Thesis & Scholar’s Lens
-          </button>
+            </button>
+            <button type="button" className="secondary-btn" onClick={onOpenTutorial}>
+            How to Play & Printer’s Manual
+            </button>
         </div>
       </div>
     </section>

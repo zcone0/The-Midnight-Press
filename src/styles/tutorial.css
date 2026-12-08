@@ -1,0 +1,228 @@
+.tutorial-card {
+  width: min(720px, 95vw);
+  max-height: 90vh;
+  gap: 0.9rem;
+}
+
+.tutorial-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 3px double #2b231b;
+  padding-bottom: 0.55rem;
+}
+
+.tutorial-close-btn {
+  background: transparent;
+  color: #3d3126;
+  border: 1px solid rgba(61, 49, 38, 0.45);
+  padding: 0.25rem 0.65rem;
+  font-family: var(--font-ui);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tutorial-close-btn:hover {
+  background: rgba(61, 49, 38, 0.1);
+}
+
+/* Period Tab Strip */
+.tutorial-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.45rem;
+}
+
+.tutorial-tab {
+  padding: 0.5rem 0.6rem;
+  font-family: var(--font-broadsheet);
+  font-size: 0.96rem;
+  background: rgba(43, 35, 27, 0.08);
+  color: #4a3a2a;
+  border: 1px solid rgba(43, 35, 27, 0.28);
+  cursor: pointer;
+  transition: background 140ms ease, color 140ms ease;
+}
+
+.tutorial-tab.is-active {
+  background: #231912;
+  color: #f3dfb8;
+  border-color: #120c08;
+}
+
+/* Content Area */
+.tutorial-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  font-size: 0.98rem;
+  line-height: 1.45;
+  color: #241d17;
+}
+
+.tutorial-lead {
+  font-size: 1.05rem;
+}
+
+.tutorial-callout {
+  padding: 0.8rem 0.95rem;
+  background: rgba(112, 57, 35, 0.08);
+  border-left: 3px solid #703923;
+}
+
+.tutorial-callout h3,
+.feature-item h3,
+.legend-heading {
+  font-family: var(--font-broadsheet);
+  font-size: 1.04rem;
+  color: #1c140e;
+  margin-bottom: 0.2rem;
+}
+
+/* 2-Column Feature Cards */
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.7rem;
+}
+
+.feature-item {
+  padding: 0.7rem 0.85rem;
+  background: rgba(255, 252, 244, 0.48);
+  border: 1px solid rgba(43, 35, 27, 0.22);
+  font-size: 0.9rem;
+}
+
+.feature-item ul {
+  padding-left: 1.05rem;
+  margin-top: 0.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.tutorial-tip {
+  font-size: 0.88rem;
+  font-style: italic;
+  text-align: center;
+  padding-top: 0.25rem;
+  color: #4a3a2a;
+}
+
+/* Icon & Visual Legend */
+.legend-heading {
+  margin-top: 0.2rem;
+  border-bottom: 1px solid rgba(43, 35, 27, 0.25);
+  padding-bottom: 0.2rem;
+}
+
+.legend-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.legend-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.9rem;
+  line-height: 1.35;
+}
+
+.legend-badge {
+  flex-shrink: 0;
+  width: 40px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-broadsheet);
+  font-size: 0.8rem;
+  font-weight: 700;
+  border-radius: 2px;
+}
+
+/* Matches the exact visual styles used on the desk */
+.badge-crown {
+  background: radial-gradient(circle at 35% 35%, #b53428, #6e160f);
+  color: #f3d5a5;
+  border: 2px solid #7d261d;
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  margin: 0 3px;
+}
+
+.badge-primary {
+  background: linear-gradient(180deg, #f7f1e3 48%, #d7c7aa 50%, #efe6d3 53%);
+  color: #3d3126;
+  border: 1px solid #574838;
+}
+
+.badge-tavern {
+  background: radial-gradient(circle at 80% 80%, rgba(138, 92, 42, 0.3), #e6cf9f);
+  color: #4f3922;
+  border: 1px dashed #695035;
+}
+
+.badge-fold {
+  background: #f5ecd9;
+  color: #82291f;
+  border-top: 1px dashed rgba(43, 35, 27, 0.35);
+  border-bottom: 3px solid rgba(130, 41, 31, 0.7);
+}
+
+.badge-grid-preview {
+  background: linear-gradient(90deg, rgba(58, 125, 68, 0.35) 50%, rgba(168, 44, 44, 0.35) 50%);
+  color: #1c1917;
+  border: 1px solid #574838;
+  font-size: 0.72rem;
+}
+
+.badge-mark {
+  background: transparent;
+  color: #82291f;
+  border: 1px dashed rgba(130, 41, 31, 0.65);
+  font-family: var(--font-ui);
+}
+
+/* Meter Swatches */
+.legend-swatch {
+  flex-shrink: 0;
+  width: 40px;
+  height: 12px;
+  border-radius: 2px;
+  border: 1px solid #4a3a2a;
+}
+
+.swatch-veracity {
+  background: linear-gradient(90deg, #8e7b56, #d9c38c);
+}
+
+.swatch-allegiance {
+  background: linear-gradient(90deg, #a83232 0%, #d45d4c 48%, #efe4ce 50%, #355c8a 52%, #6396cc 100%);
+}
+
+.swatch-heat {
+  background: linear-gradient(90deg, #b85c2b, #d93829);
+}
+
+/* Footer Nav */
+.tutorial-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  border-top: 1px solid rgba(43, 35, 27, 0.24);
+  padding-top: 0.75rem;
+}
+
+.tutorial-step-nav {
+  display: flex;
+  gap: 0.5rem;
+}
+
+@media (max-width: 640px) {
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+}

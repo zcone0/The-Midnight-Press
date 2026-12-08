@@ -8,21 +8,23 @@ export const NIGHT_ONE_BLOCKS = [
       veracityDelta: -8,
       allegianceDelta: 0,
       heatDelta: 0,
-      note: "Omitting verified eyewitness testimony weakens public trust (-8 Veracity).",
+      note: "Omitting eyewitness accounts of the fire weakens public trust (-8 Veracity).",
     },
     scholarMeta: {
-      sourceType: "Primary Source (Eyewitness Account)",
-      citation: "Primary Source Placeholder — Eyewitness Letter on the Great Fire of New York (Sept. 1776).",
+      sourceType: "Primary Source (1776 New York Fire Accounts)",
+      citation:
+        "Force, Peter, ed. American Archives: Fifth Series, vol. 2 (1851), pp. 462–463; David Grim's account of the 1776 New York Fire.",
       secondaryTieIn:
-        "Illustrates how factual reporting during wartime competed against faster, emotionally charged partisan narratives.",
+        "Reflects how eyewitnesses documented wind direction, broken fire pumps, and chaos near Whitehall Slip while competing factions rushed to assign political blame.",
       designRationale:
-        "Takes 6 grid cells (2×3) in full form, forcing players to sacrifice front-page real estate to preserve high Veracity.",
+        "Occupies 6 cells (2×3) in full form, forcing players to give up valuable broadsheet space to preserve high Veracity.",
     },
     variants: {
       unvarnished: {
-        label: "Full Testimony",
-        headline: "THE WIND CLAIMED TRINITY",
-        excerpt: "“The gale shifted south-east; no hand could halt the sparks leaping from Whitehall Slip.”",
+        label: "Full Eyewitness Report",
+        headline: "GALE DRIVES FLAMES PAST TRINITY",
+        excerpt:
+          "Starting near Whitehall Slip after midnight, high harbor winds carried sparks north as broken pumps slowed every bucket line.",
         width: 2,
         height: 3,
         veracityDelta: +15,
@@ -31,11 +33,12 @@ export const NIGHT_ONE_BLOCKS = [
       },
       softened: {
         label: "Brief Notice",
-        headline: "FIRE NEAR WHITEHALL",
-        excerpt: "“Several blocks of timber houses were lost last evening to high harbor winds.”",
+        headline: "FIRE NEAR WHITEHALL SLIP",
+        excerpt:
+          "Timber dwellings along Broadway and the west wards suffered severe damage before morning winds eased.",
         width: 2,
         height: 2,
-        veracityDelta: +5,
+        veracityDelta: +6,
         allegianceDelta: 0,
         heatDelta: 0,
       },
@@ -50,33 +53,36 @@ export const NIGHT_ONE_BLOCKS = [
       veracityDelta: +4,
       allegianceDelta: 0,
       heatDelta: 0,
-      note: "Spiking an unverified tavern rumor earns quiet credibility (+4 Veracity).",
+      note: "Holding back an unverified waterfront rumor quietly boosts credibility (+4 Veracity).",
     },
     scholarMeta: {
-      sourceType: "Secondary Article Concept (Propaganda & Rumor)",
-      citation: "Secondary Article Placeholder — Revolutionary Print Culture & Public Mobilization.",
+      sourceType: "Secondary Article Concept (Revolutionary Rumor & Networks)",
+      citation:
+        "Adelman, Joseph M. \"'A Constitutional Conveyance of Intelligence, Public and Private': The Post Office, the Business of Printing, and the American Revolution.\" Enterprise & Society, vol. 11, no. 4, Dec. 2010, pp. 709–752.",
       secondaryTieIn:
-        "Models how unverified rumors spread through taverns and print accelerated Patriot solidarity even when accuracy was uncertain.",
+        "Illustrates how colonial printers navigated oral tavern rumors and partisan intelligence networks while weighing political influence against commercial survival.",
       designRationale:
-        "Grants a fast +20 Patriot swing at the cost of -15 Veracity and +25 Heat, testing whether players trade truth for mobilization.",
+        "Delivers a fast +20 Patriot swing at the cost of -15 Veracity and +24 Heat, testing whether players trade accuracy for outrage.",
     },
     variants: {
       unvarnished: {
         label: "Fiery Accusation",
-        headline: "GARRISON LOOTS THE ASHES!",
-        excerpt: "“Men at Fraunces swear regulars barred citizens from buckets while emptying cellars.”",
+        headline: "GARRISON LOOTS THE BURNING WARDS!",
+        excerpt:
+          "Patrons near the docks swear armed patrols blocked residents from saving goods while emptying unburned cellars.",
         width: 2,
-        height: 2,
+        height: 3,
         veracityDelta: -15,
         allegianceDelta: +20,
-        heatDelta: +25,
+        heatDelta: +24,
       },
       softened: {
         label: "Guarded Whisper",
-        headline: "ORDER QUESTIONED IN WARDS",
-        excerpt: "“Residents express unease at the slow arrival of garrison patrols during the blaze.”",
+        headline: "DISORDER REPORTED IN FIRE WARDS",
+        excerpt:
+          "Merchants voice unease over scattered plundering during the confusion along the lower streets.",
         width: 2,
-        height: 1,
+        height: 2,
         veracityDelta: -5,
         allegianceDelta: +8,
         heatDelta: +8,
@@ -92,36 +98,84 @@ export const NIGHT_ONE_BLOCKS = [
       veracityDelta: 0,
       allegianceDelta: +6,
       heatDelta: +18,
-      note: "Ignoring Gen. Howe's mandatory proclamation draws patrol suspicion (+18 Heat).",
+      note: "Omitting General Howe's official fire notice draws garrison suspicion (+18 Heat).",
     },
     scholarMeta: {
-      sourceType: "Primary Source (British Martial Proclamation)",
-      citation: "Howe, William. Proclamations to the Inhabitants of New York (Autumn 1776).",
+      sourceType: "Primary Source (British Garrison Correspondence)",
+      citation:
+        "Howe, William. Dispatch to Lord George Germain, York-Island, 23 Sept. 1776, in Peter Force, ed., American Archives: Fifth Series, vol. 2 (1851), pp. 462–463.",
       secondaryTieIn:
-        "Demonstrates how occupied-city printers faced coercive censorship, shaping compliance and covert resistance.",
+        "Demonstrates how British authorities immediately blamed revolutionary saboteurs to tighten military control over occupied Manhattan.",
       designRationale:
-        "Its wide 4×1 banner footprint encourages players to either surrender the top lead slot or bury it in Row 6 for 0.5× impact.",
+        "Its 4×1 banner footprint encourages players to either surrender the top lead row or bury it at the bottom for 0.5× weight.",
     },
     variants: {
       unvarnished: {
         label: "Royal Proclamation",
-        headline: "REBEL INCENDIARIES BLAMED",
-        excerpt: "“By Order of Gen. Howe: All loyal subjects must report rebel agents seen with sulfur.”",
+        headline: "REBEL INCENDIARIES BLAMED FOR BLAZE",
+        excerpt:
+          "By Garrison Order: Citizens must immediately report any suspected rebel agents found near the ruins after dark.",
         width: 4,
         height: 1,
         veracityDelta: -10,
         allegianceDelta: -20,
-        heatDelta: -15,
+        heatDelta: -16,
       },
       softened: {
-        label: "Trimmed Edict",
-        headline: "GARRISON CURFEW NOTICE",
-        excerpt: "“Commanding officers remind citizens that all lanterns must be doused by nine.”",
+        label: "Trimmed Notice",
+        headline: "GARRISON CURFEW & WATCH ORDER",
+        excerpt:
+          "Commanding officers remind householders that evening patrols will question anyone abroad past curfew.",
         width: 2,
         height: 1,
         veracityDelta: 0,
         allegianceDelta: -8,
-        heatDelta: -5,
+        heatDelta: -6,
+      },
+    },
+  },
+  {
+    id: "tryon_ruin_tally",
+    category: "Primary Source",
+    allegiance: "loyalist",
+    veracity: "verified",
+    omissionPenalty: {
+      veracityDelta: -6,
+      allegianceDelta: +4,
+      heatDelta: +4,
+      note: "Skipping the verified housing tally hides the civilian toll on displaced families (-6 Veracity).",
+    },
+    scholarMeta: {
+      sourceType: "Primary Source (Governor's & Civic Relief Reports)",
+      citation:
+        "Tryon, William. Dispatch to Lord George Germain, New York, 24 Sept. 1776, in Peter Force, ed., American Archives: Fifth Series, vol. 2 (1851), pp. 493–494.",
+      secondaryTieIn:
+        "Captures how nearly a sixth to a quarter of New York's buildings burned, leaving hundreds of loyalist and neutral families destitute while straining British occupation quarters.",
+      designRationale:
+        "Pairs high Veracity with a mild Loyalist lean, showing players that factual reporting does not always align neatly with one faction.",
+    },
+    variants: {
+      unvarnished: {
+        label: "Full Damage Ledger",
+        headline: "FIVE HUNDRED HOMES REDUCED TO ASH",
+        excerpt:
+          "Ward counts confirm nearly a fifth of the city lies ruined, leaving hundreds of families pleading for garrison shelter.",
+        width: 2,
+        height: 3,
+        veracityDelta: +14,
+        allegianceDelta: -10,
+        heatDelta: -6,
+      },
+      softened: {
+        label: "Relief Appeal",
+        headline: "VESTRY COLLECTS BLANKETS FOR POOR",
+        excerpt:
+          "Church wardens request spare coats and bread for families burned out near Broad Street.",
+        width: 2,
+        height: 2,
+        veracityDelta: +6,
+        allegianceDelta: -4,
+        heatDelta: -2,
       },
     },
   },
