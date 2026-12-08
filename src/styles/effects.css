@@ -1,0 +1,36 @@
+/* Fullscreen container that NEVER blocks mouse clicks or dragging */
+.dust-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 900;
+}
+
+.dust-speck {
+  position: absolute;
+  top: -12px;
+  border-radius: 50%;
+  /* Soft warm plaster/ash hue that catches candlelight */
+  background: radial-gradient(circle, rgba(242, 224, 189, 0.95), rgba(210, 185, 145, 0));
+  will-change: transform, opacity;
+  animation: cellarDustFall var(--duration, 4s) ease-in var(--delay, 0s) forwards;
+}
+
+@keyframes cellarDustFall {
+  0% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0;
+  }
+  12% {
+    opacity: var(--max-opacity, 0.5);
+  }
+  75% {
+    opacity: var(--max-opacity, 0.35);
+  }
+  100% {
+    /* Drifts sideways by --drift-x while falling past the bottom edge */
+    transform: translate3d(var(--drift-x, 24px), 108vh, 0);
+    opacity: 0;
+  }
+}

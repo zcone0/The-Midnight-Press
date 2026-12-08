@@ -1,0 +1,84 @@
+.lead-block {
+  /* Dynamically sized using grid units (e.g., 1 cell = 76px) */
+  width: calc(var(--cols) * var(--cell-size, 76px));
+  min-height: calc(var(--rows) * var(--cell-size, 76px));
+
+  background: linear-gradient(145deg, var(--lead-light), var(--lead-dark));
+  color: var(--lead-text);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 2px;
+  padding: 0.65rem 0.75rem;
+
+  /* Gives the cast-metal beveled depth */
+  box-shadow:
+    inset 1px 1px 0 rgba(255, 255, 255, 0.2),
+    inset -2px -2px 4px rgba(0, 0, 0, 0.7),
+    0 8px 18px rgba(0, 0, 0, 0.65);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.4rem;
+  cursor: grab;
+  transition: transform 160ms ease, box-shadow 160ms ease, background 220ms ease;
+}
+
+.lead-block:hover {
+  transform: translateY(-2px);
+  border-color: rgba(255, 190, 95, 0.45);
+}
+
+/* Visual cue for selected / active framing */
+.lead-block.is-selected {
+  outline: 2px solid var(--candle-amber);
+  box-shadow: 0 0 18px rgba(255, 190, 95, 0.25);
+}
+
+.lead-block__meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  opacity: 0.78;
+}
+
+.lead-block__headline {
+  font-family: var(--font-broadsheet);
+  font-size: 1.05rem;
+  line-height: 1.1;
+  color: #e4e8ee;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
+}
+
+.lead-block__excerpt {
+  font-family: var(--font-ui);
+  font-size: 0.88rem;
+  line-height: 1.25;
+  font-style: italic;
+  color: #c8cdd4;
+}
+
+.lead-block__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 0.35rem;
+  font-size: 0.75rem;
+}
+
+.variant-toggle-btn {
+  background: rgba(255, 190, 95, 0.12);
+  color: var(--candle-amber);
+  border: 1px solid rgba(255, 190, 95, 0.35);
+  font-family: var(--font-ui);
+  font-size: 0.75rem;
+  padding: 0.15rem 0.45rem;
+  cursor: pointer;
+}
+
+.variant-toggle-btn:hover {
+  background: rgba(255, 190, 95, 0.25);
+}
