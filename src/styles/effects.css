@@ -34,3 +34,34 @@
     opacity: 0;
   }
 }
+
+/* Fullscreen candlelight overlay */
+.candle-vignette {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 950;
+  background: radial-gradient(
+    340px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+    rgba(255, 221, 160, 0.12) 0%,
+    rgba(255, 175, 78, 0.04) 38%,
+    rgba(30, 21, 17, 0) 100%
+  );
+  animation: candleBreathe 4.5s ease-in-out infinite alternate;
+}
+
+/* flame flicker */
+@keyframes candleBreathe {
+  0% {
+    opacity: 0.75;
+  }
+  40% {
+    opacity: 0.9;
+  }
+  70% {
+    opacity: 0.72;
+  }
+  100% {
+    opacity: 0.84;
+  }
+}
