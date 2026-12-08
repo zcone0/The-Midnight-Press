@@ -1,0 +1,35 @@
+:root {
+  /* Fonts */
+    --font-broadsheet: "IM Fell DW Pica", Georgia, serif;
+    --font-editorial: "Cinzel Decorative", serif;
+    --font-ui: "Cormorant Garamond", Garamond, serif;
+
+    /* How theyre used */
+    --font-header: var(--font-broadsheet);
+    --font-title: var(--font-editorial);
+    --font-body: var(--font-ui);
+
+    /* Material Palette */
+    --bg-cellar: #0b0806;
+    --lead-light: #2b2d30;
+    --lead-dark: #1a1b1e;
+    --lead-text: #b8bec6;
+    --ink-obsidian: #0d0d0d;
+    --parchment: #efe4ce;
+    --parchment-ink: #1c1917;
+    --candle-amber: #ffbe5f;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-cellar);
+    color: var(--parchment);
+    font-family: var(--font-ui);
+    overflow: hidden;
+    user-select: none;
+}

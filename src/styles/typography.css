@@ -1,0 +1,64 @@
+/* 1. IM Fell DW Pica */
+@font-face {
+  font-family: "IM Fell DW Pica";
+  src: url("../assets/fonts/IMFellDWPica-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IM Fell DW Pica";
+  src: url("../assets/fonts/IMFellDWPica-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* 2. Cormorant Garamond*/
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../assets/fonts/CormorantGaramond-VariableFont_wght.ttf") format("truetype");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../assets/fonts/CormorantGaramond-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 300 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Cinzel-Decorative */
+@font-face {
+    font-family: "Cinzel Decorative";
+    src: url(../assets/fonts/CinzelDecorative-Regular.ttf);
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+/* Reusable Period Typography Classes */
+.broadsheet-headline {
+  font-family: var(--font-broadsheet);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+
+.menu-titles {
+    font-family: var(--font-editorial);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    line-height: 1.4;
+}
+
+.body-text {
+  font-family: var(--font-ui);
+  font-size: 1.1rem;
+  line-height: 1.45;
+}
