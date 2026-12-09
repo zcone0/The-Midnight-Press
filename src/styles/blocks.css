@@ -180,6 +180,10 @@
   outline: 1px solid rgba(125, 38, 29, 0.45);
 }
 
+.lead-block[data-category="Crown Order"] .lead-block__meta {
+  padding-right: 30px;
+}
+
 .lead-block[data-category="Crown Order"]::after {
   content: "♛";
   position: absolute;
