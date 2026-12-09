@@ -28,8 +28,18 @@ export const WORKS_CITED = [
       "Force, Peter, editor. American Archives: Fifth Series, vol. 2, M. St. Clair Clarke and Peter Force, 1851, pp. 461–463, 493–494.",
   },
   {
-    type: "Course Reading (Add Your Class Text Here)",
+    type: "Course Reading (Unit 3 — Week 5)",
     entry:
-      "[Insert the specific American Studies I textbook chapter or assigned reading from your American Revolution unit here.]",
+      "\"Pamphleteer Thomas Paine Advocates the 'Common Sense' of Independence.\" Major Problems in American History, pp. 99–102.",
+  },
+  {
+    type: "Course Reading (Unit 3 — Week 4)",
+    entry:
+      "\"Congress Condemns the Stamp Act.\" Major Problems in American History, pp. 98–99.",
+  },
+  {
+    type: "Course Theory Reading (Unit 5 — Week 12)",
+    entry:
+      "Anderson, Benedict. \"Introduction.\" Imagined Communities: Reflections on the Origin and Spread of Nationalism, pp. 5–7.",
   },
 ];
