@@ -96,7 +96,7 @@ export default function TutorialModal({ isOpen, onClose, onStartFromTutorial, sh
                 <h3>1. Drag, Snap & Rearrange</h3>
                 <p>
                   Drag paper clippings from the left desk onto the{" "}
-                  <strong>4×6 broadsheet grid</strong>. You can reposition clippings
+                  <strong>5×6 broadsheet grid</strong>. You can reposition clippings
                   freely on the page, or drag them off the paper to return them to the
                   tray.
                 </p>
